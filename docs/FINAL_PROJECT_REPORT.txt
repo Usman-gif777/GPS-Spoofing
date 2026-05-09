@@ -1,0 +1,81 @@
+
+===============================================================================
+                    FINAL PROJECT REPORT
+         GPS SPOOFING DETECTION USING MACHINE LEARNING
+===============================================================================
+
+Student: Usman Masih
+Date: 2026-03-19
+
+===============================================================================
+1. EXECUTIVE SUMMARY
+===============================================================================
+This project developed a machine learning system to detect GPS spoofing attacks
+with 99.97% accuracy using the XGBoost algorithm. The system analyzes GPS data
+patterns to distinguish between normal and spoofed signals, providing a
+software-only solution for cybersecurity education and research.
+
+===============================================================================
+2. DATASET OVERVIEW
+===============================================================================
+Source: Autonomous Vehicle GPS Security Dataset (University of Arizona)
+Total Samples: 58,621
+Total Features: 31
+Training Samples: 46,896 (80%)
+Testing Samples: 11,724 (20%)
+
+===============================================================================
+3. MODEL PERFORMANCE COMPARISON
+===============================================================================
++----------------+----------+-----------+----------+----------+
+| Model          | Accuracy | Precision | Recall   | F1 Score |
++----------------+----------+-----------+----------+----------+
+| Random Forest  | 0.9969   | 0.9969    | 0.9969   | 0.9969   |
+| XGBoost        | 0.9997   | 0.9997    | 0.9997   | 0.9997   |
++----------------+----------+-----------+----------+----------+
+
+Cross-Validation Results (5-fold):
+- Random Forest: Mean F1 = 0.8785
+- XGBoost: Mean F1 = 0.9329
+
+===============================================================================
+4. TOP 10 IMPORTANT FEATURES
+===============================================================================
+1. groundSpeed: 0.6661
+2. gps.mgrs: 0.1564
+3. localPosition.y: 0.0215
+4. gps.count: 0.0210
+5. localPosition.vx: 0.0167
+6. heading: 0.0143
+7. altitudeTuningSetpoint: 0.0143
+8. altitudeRelative: 0.0138
+9. localPosition.z: 0.0114
+10. localPosition.vz: 0.0081
+
+===============================================================================
+5. CONCLUSION
+===============================================================================
+The XGBoost model achieved 99.97% F1 score, demonstrating that
+machine learning can effectively detect GPS spoofing attacks. This system can
+be integrated into navigation systems to provide real-time alerts when
+spoofing is detected.
+
+Key Achievements:
+- Successfully processed 58,621 GPS samples
+- Achieved 99.97% detection accuracy
+- Implemented both Random Forest and XGBoost
+- Performed 5-fold cross-validation
+- Created comprehensive visualizations
+
+===============================================================================
+6. FUTURE WORK
+===============================================================================
+- Real-time implementation with live GPS streams
+- Integration with Galileo OSNMA authentication
+- Deep learning approaches (LSTM, CNN)
+- Mobile application development
+- Hardware testing with actual GPS receivers
+
+===============================================================================
+                        END OF REPORT
+===============================================================================

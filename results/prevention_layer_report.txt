@@ -1,0 +1,45 @@
+
+===============================================================================
+              GPS SPOOFING DETECTION - PREVENTION LAYER REPORT
+===============================================================================
+Date: 2026-03-19 12:06:34
+Student: Usman Masih
+
+===============================================================================
+1. LAYER 1: PREVENTION MECHANISMS
+===============================================================================
+
+1.1 OSNMA (Open Service Navigation Message Authentication)
+-----------------------------------------------------------
+- Simulates Galileo's digital signature authentication
+- Uses HMAC-SHA256 for cryptographic verification
+- Spoofed signals fail signature verification
+
+1.2 Multi-Constellation Verification
+------------------------------------
+- Cross-checks positions from GPS, Galileo, and GLONASS
+- 50 meter tolerance for consistency
+- Detects sophisticated attacks targeting single system
+
+===============================================================================
+2. INTEGRATION WITH LAYER 2 (ML DETECTION)
+===============================================================================
+Complete pipeline combines:
+- Layer 1: Prevention (OSNMA + Multi-constellation)
+- Layer 2: Detection (XGBoost with 99.96% F1 Score)
+
+===============================================================================
+3. TEST RESULTS
+===============================================================================
+- OSNMA: Successfully rejects signals with invalid signatures
+- Multi-Constellation: Detects inconsistencies >50m
+- Pipeline: Complete end-to-end security solution
+
+===============================================================================
+4. CODE FILES IMPLEMENTED
+===============================================================================
+- 06_prevention_layer.py - Complete prevention implementation
+
+===============================================================================
+                        END OF PREVENTION LAYER REPORT
+===============================================================================

@@ -1,0 +1,36 @@
+
+===========================================================
+GPS SPOOFING DETECTION - MODEL TRAINING REPORT
+===========================================================
+Date: 2026-03-18 22:25:50
+Model: Random Forest Classifier
+
+DATASET INFORMATION
+-------------------
+Total Samples: 58621
+Training Samples: 46896 (80.0%)
+Testing Samples: 11725 (20.0%)
+Features: 31
+Target Column: dataType
+
+MODEL PERFORMANCE
+-----------------
+Accuracy:  0.9969
+Precision: 0.9969
+Recall:    0.9969
+F1 Score:  0.9969
+
+TOP 10 FEATURES
+---------------
+1. groundSpeed: 0.1497
+2. localPosition.y: 0.1302
+3. gps.lat: 0.0893
+4. headingToHome: 0.0864
+5. gps.hdop: 0.0856
+6. gps.lon: 0.0702
+7. gps.mgrs: 0.0629
+8. gps.count: 0.0629
+9. gps.lock: 0.0609
+10. gps.vdop: 0.0419
+
+===========================================================

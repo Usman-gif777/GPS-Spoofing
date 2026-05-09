@@ -1,0 +1,30 @@
+
+===========================================================
+GPS SPOOFING DETECTION - DATA CLEANING REPORT
+===========================================================
+Date: 2026-03-18 22:10:10
+Student: Usman Masih
+
+1. DATASET SUMMARY
+------------------
+                    BEFORE          AFTER
+Rows:                62,042       58,621
+Columns:                117           74
+
+2. CLEANING ACTIONS
+-------------------
+Duplicate rows removed: 3,421
+Columns removed:        43
+
+3. CLASSIFICATION COLUMN
+------------------------
+Using: dataType
+
+4. NEXT STEPS - DAY 3
+---------------------
+- Feature correlation analysis
+- Train/test split
+- Random Forest model training
+- F1 Score calculation
+
+===========================================================

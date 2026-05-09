@@ -1,0 +1,33 @@
+
+===========================================================
+GPS SPOOFING DETECTION - MODEL COMPARISON REPORT
+===========================================================
+Date: 2026-03-18 22:32:39
+
+MODEL PERFORMANCE COMPARISON
+---------------------------
+
+Random Forest:
+   Accuracy:  0.9969
+   Precision: 0.9969
+   Recall:    0.9969
+   F1 Score:  0.9969
+
+XGBoost:
+   Accuracy:  0.9997
+   Precision: 0.9997
+   Recall:    0.9997
+   F1 Score:  0.9997
+
+CROSS-VALIDATION RESULTS (5-Fold F1 Scores)
+----------------------------------------
+Random Forest:
+   Scores: [0.63554879 0.99965887 0.99278983 0.96888542 0.7955791 ]
+   Mean F1: 0.8785 (+/- 0.2854)
+XGBoost:
+   Scores: [0.74826139 0.99965882 0.99218839 0.96245087 0.9618519 ]
+   Mean F1: 0.9329 (+/- 0.1871)
+
+BEST MODEL: XGBoost with F1 Score = 0.9997
+
+===========================================================

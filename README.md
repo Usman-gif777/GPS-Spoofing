@@ -31,5 +31,5 @@ GPS spoofing is a cyber attack where fake GPS signals deceive receivers into cal
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/GPS-Spoofing-Detection.git
+git clone https://github.com/Usman-gif777/GPS-Spoofing-Detection.git
 cd GPS-Spoofing-Detection# GPS-Spoofing

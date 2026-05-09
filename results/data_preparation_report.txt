@@ -1,0 +1,25 @@
+
+===========================================================
+GPS SPOOFING DETECTION - DATA PREPARATION REPORT
+===========================================================
+Date: 2026-03-18 21:34:41
+Student: [YOUR NAME]
+
+1. DATASET OVERVIEW
+-------------------
+Total Samples: 62,042
+Total Features: 117
+Memory Usage: 67.73 MB
+
+2. DATA QUALITY
+---------------
+Missing Values: 2708376
+Duplicate Rows: 3,421
+
+3. CLASS DISTRIBUTION
+---------------------
+Normal (0): 46,197 (74.46%)
+Spoofed (1): 15,845 (25.54%)
+Total: 62,042
+
+===========================================================
